@@ -1,0 +1,1390 @@
+[
+    {
+        "manual": {
+            "titulo": "Manual de Doctrina y Preparación Bautismal",
+            "departamento": "Departamento de Publicaciones",
+            "iglesia": "Iglesia de Dios",
+            "introduccion_general": "La Iglesia de Dios, procura por todos los medios guiar a su pueblo a una vida cristiana victoriosa. Predica la salvación plena, pero también señala el camino hacia la práctica de la justicia y la rectitud en la vida cristiana.",
+            "partes": [
+                {
+                    "numero": 1,
+                    "nombre": "Preparación Bautismal",
+                    "introduccion": "Contiene lecciones que le llamamos 'La Doctrina del Comienzo' o 'Enseñanza Primaria'; en ellas el lector descubre su condición de pecador delante de Dios, pero también le muestra el camino para reconciliarse con su Creador.",
+                    "descripcion": "15 lecciones fundamentales para la preparación bautismal",
+                    "lecciones_detalle": "Ver sección categorias para contenido completo de cada lección"
+                }
+            ]
+        },
+        "categorias": [
+            {
+                "id": "preparacion_bautismal",
+                "nombre": "Preparación Bautismal",
+                "descripcion": "Estudios fundamentales para quienes desean bautizarse",
+                "icono": "droplet-fill",
+                "lecciones": [
+                    {
+                        "numero": 1,
+                        "titulo": "Hacer notar que somos pecadores",
+                        "descripcion": "Reconocimiento del pecado y la necesidad de salvación.",
+                        "archivo": "Leccion1-1.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "En vista de que éstas lecciones tienen por objeto prepararlo para su bautismo, le son expuestas a fin de que pueda entender esencialmente los temas; por consiguiente, es necesario que dedique una parte de su tiempo para estudiar éstas lecciones, pues es muy importante que las indicaciones que aquí encontrará sean parte de su vida y para que en usted se efectúe un verdadero bautismo.",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "USTED ES PECADOR",
+                                "descripcion": "Lo primero que usted debe entender y aceptar es: que su actual condición es de pecado, por dos razones:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Por la naturaleza humana de la cual procede",
+                                        "contenido": "Salmo 51:5 \"He aquí en maldad he sido formado y en pecado me concibió mi madre.\"\nGénesis 8:21 \"…Porque el intento del corazón del hombre es malo desde su juventud.\"\nRomanos 5:12 \"Por tanto, así como el pecado entró en el mundo por medio de un hombre, y por medio del pecado la muerte, así también la muerte alcanzó a todos los hombres, por cuanto todos pecaron.\""
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Porque ha practicado el pecado",
+                                        "contenido": "Romanos 3:9-23; 1ª Juan 1:10."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "¿QUE ES PECADO?",
+                                "descripcion": "Pecado es un error que el humano comete, y con el cual contradice la voluntad de Dios. Consideremos algunos ejemplos:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Es saber hacer lo bueno y no hacerlo",
+                                        "contenido": "Santiago 4:17."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Es la transgresión de la ley",
+                                        "contenido": "1ª Juan 3:4"
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "Toda maldad",
+                                        "contenido": "1ª Juan 5:17."
+                                    }
+                                ],
+                                "conclusion": "Si, toda maldad ya sea física o mental, es pecado delante de Dios. Por medio de la conciencia se sabe qué es lo bueno y al no obedecer se peca. Romanos 2:14-15."
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "EFECTOS DEL PECADO",
+                                "descripcion": "Toda acción que la persona efectúa en la cual está involucrada la voluntad de Dios, tendrá su justa recompensa. ¿Cuál será la recompensa para quienes contradicen la voluntad de Dios? Miremos:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Es estar destituido de la gloria de Dios",
+                                        "contenido": "Romanos 3:23."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "La paga del pecado es muerte",
+                                        "contenido": "Romanos 6:23."
+                                    }
+                                ],
+                                "conclusion": "Usted debe tener muy en cuenta que, si muere en su condición de pecado, no tendrá parte en el reino de Dios, por lo tanto, necesita aceptar el único medio de remisión que Dios le ofrece para el perdón de sus pecados."
+                            },
+                            {
+                                "numero": 4,
+                                "titulo": "EL MEDIO QUE DIOS OFRECE PARA LIMPIAR SUS PECADOS",
+                                "descripcion": "El medio que Dios brinda para perdonar al pecador es gratuitamente, por su gracia y por la sangre de nuestro Señor Jesucristo. Dios solamente pide tener fe en su Hijo, merecíamos la muerte, pero él murió por nosotros.",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Por medio de la sangre de Cristo se obtiene el perdón de los pecados",
+                                        "contenido": "Efesios 1:7"
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Cristo Jesús vino al mundo para salvar a los pecadores",
+                                        "contenido": "1ª Timoteo 2:6"
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 5,
+                                "titulo": "¿CUANDO ES QUE EL PECADOR ACEPTA EL MEDIO DE REMISIÓN?",
+                                "descripcion": "La persona que acepta el único medio de remisión de pecados que Dios ofrece, lo demuestra cuando es sumergida en las aguas del bautismo, Hechos 2:37-38.",
+                                "puntos": [],
+                                "conclusion": "La persona que no acepta el bautismo, demuestra con su forma de proceder que no acepta la sangre de Jesucristo para remisión de sus pecados. La aceptación es interna silenciosa en el corazón, como dice: Romanos 10:10. \"Porque con el corazón se cree para justicia, y con la boca se confiesa para salvación.\" Pero la señal evidente de esta aceptación la da la persona cuando es bautizado."
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 2,
+                        "titulo": "¿Qué se necesita para ser bautizado?",
+                        "descripcion": "Requisitos y preparación espiritual para el bautismo.",
+                        "archivo": "Leccion1-2.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Tenga presente que si usted desea obtener un verdadero bautismo deberá tener plena conciencia de sus deberes delante del Señor; además de eso, se le recomienda que ponga todo empeño en la obediencia que el Señor demanda, de ésta manera su bautismo será el fruto de una conciencia sincera delante de Dios.",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "TENER FE",
+                                "descripcion": "El requisito para ser bautizado es tener fe; fe en Dios, Hebreos 11:6; fe en Cristo, Romanos 3:22.",
+                                "puntos": [
+                                    {
+                                        "titulo": "Tener fe en Dios",
+                                        "contenido": "Tener fe en Dios significa estar seguro que el diseñó el Plan de Salvación para la humanidad, entregando a su Hijo Jesucristo. Juan 3:16"
+                                    },
+                                    {
+                                        "titulo": "Tener fe en Cristo",
+                                        "contenido": "Tener fe en Cristo significa creer y estar plenamente seguro que su sangre limpiará de todo pecado a la persona que se bautiza porque desea agradar a Dios."
+                                    }
+                                ],
+                                "conclusion": "Por medio de la fe, la persona manifiesta dos manifestaciones: Arrepentimiento y Conversión."
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "ARREPENTIMIENTO",
+                                "descripcion": "El arrepentimiento se puede explicar a través de algunos conceptos teológicos entre los cuales podemos enumerar los siguientes:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Sentimiento sincero del corazón",
+                                        "contenido": "Arrepentimiento es un sentimiento sincero que emana del corazón, el cual es la manifestación de la fe en nuestro Señor Jesucristo."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Comprensión de estar alejado de Dios",
+                                        "contenido": "El arrepentimiento lo manifiesta la persona cuando ha comprendido que su vida ha estado alejada de Dios y que por eso se allega a él, en forma humilde a suplicar de su misericordia y perdón."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "Pesar o remordimiento",
+                                        "contenido": "Arrepentimiento es el pesar o remordimiento que se siente por haber hecho lo contrario a la voluntad de Dios."
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "Decisión de cambiar",
+                                        "contenido": "El arrepentimiento lo manifiesta la persona cuando deja el camino de perdición con el propósito de entregarse a Dios para obedecerle."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "LA CONVERSIÓN",
+                                "descripcion": "",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Cambio de condición",
+                                        "contenido": "La conversión significa renovar o cambiar una cosa por otra, para nuestro caso, conversión significa: Cambiar la condición de pecador a la condición de santidad, Efesios 4:22-24."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Cambio personal voluntario",
+                                        "contenido": "La conversión personal es un cambio que no debe ser forzado por iniciativa de otra persona, más bien debe ser un motivo nacido de la condición individual que le ha hecho meditar en que la vida alejada de Dios tiene consecuencias funestas para nuestras almas, 1ª Tesalonicenses 1:9."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "No requiere conocimiento teológico completo",
+                                        "contenido": "La conversión no se logra simplemente por medios teológicos, es decir, que para que usted logre su conversión no necesita conocer toda la palabra de Dios, basta que simplemente comprenda el propósito de la obra realizada por Cristo para su bien y lo acepto como su Salvador personal, Hechos 11:21."
+                                    }
+                                ],
+                                "conclusion": "La fe que deposite en Cristo hará que usted acepte su sacrificio con todo su corazón. La sinceridad con que usted actúe le producirá un verdadero arrepentimiento y esto le proporcionará la conversión."
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 3,
+                        "titulo": "Símbolos del bautismo",
+                        "descripcion": "Significado profundo de los símbolos bautismales.",
+                        "archivo": "Leccion1-3.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "En esta ocasión se estudiará algunos símbolos del bautismo, con el propósito de que toda persona que desee realizar su bautismo esté consciente de lo que esto significa, para que su vida cristiana sea un verdadero éxito.",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "BAUTIZARSE SIGNIFICA MORIR",
+                                "descripcion": "La palabra \"Bautizar\" se deriva del latín \"Baptizarre\" que significa \"sumergir\". Por esta razón al momento de bautizar a una persona se le sumerge totalmente en el agua, es decir se le sepulta, Romanos 6:4.",
+                                "puntos": [
+                                    {
+                                        "titulo": "¿Qué es lo que muere en el bautismo?",
+                                        "contenido": "Pero este término de morir no debe aplicarse únicamente al momento de sumergir a la persona en el agua, verdaderamente la persona debe morir. ¿Qué es lo que muere en el bautismo? Lo que muere es el viejo hombre, la antigua personalidad de pecado, como dice en Efesios 4:22 y 2ª Corintios 5:17."
+                                    },
+                                    {
+                                        "titulo": "Muerte al pecado",
+                                        "contenido": "Como ya hemos reconocido que nuestra condición es de pecado y nos hemos arrepentido de ese sistema de vida, y ese mismo arrepentimiento ha hecho que nos convirtamos a Dios, esto mismo da por resultado nuestra muerte al pecado. Romanos 6:2."
+                                    },
+                                    {
+                                        "titulo": "El nuevo hombre",
+                                        "contenido": "Bautizarse significa una muerte total al pecado (Romanos 6:11). El nuevo hombre, es el que debe salir de las aguas bautismales. El hombre que ha sido engendrado por la voluntad de Dios. (Juan 1:13; Efesios 4:24)."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "BAUTIZARSE SIGNIFICA HACER UN PACTO",
+                                "descripcion": "La palabra pacto quiere decir: \"Acuerdo entre dos partes: Dios y la persona\" Gálatas 3:15. En este caso del bautismo, una parte es Dios y otra la persona.",
+                                "puntos": [
+                                    {
+                                        "titulo": "Dios en su plan Redentor se compromete:",
+                                        "contenido": "a) Perdonar sus pecados (1ª Juan 2:12)\nb) Participar del Don del Espíritu Santo y darle la vida eterna. Hechos 10:43-45; 1ª Juan 2:25."
+                                    },
+                                    {
+                                        "titulo": "USTED QUEDA OBLIGADO A:",
+                                        "contenido": "a) Aceptar a Jesucristo (Juan 1:12)\nb) Obedecer la fe (Romanos 16:26)\nc) Estar firme hasta el fin (Hebreos 3:14)"
+                                    },
+                                    {
+                                        "titulo": "El nuevo pacto",
+                                        "contenido": "Al bautizarse usted ingresa al nuevo pacto realizado por Cristo en la cruz del calvario. (Mat. 26:28)"
+                                    },
+                                    {
+                                        "titulo": "No ponga la mirada en los hombres",
+                                        "contenido": "A partir de su bautismo no debe poner la mirada en los hombres, porque ellos están llenos de defectos. Jamás tendrá razón si quebranta el pacto por motivo de los humanos. Hebreos 12:2"
+                                    },
+                                    {
+                                        "titulo": "Manténgase viendo al invisible",
+                                        "contenido": "No ponga la mirada en quien le evangelizó; ni en el Ministro de la Iglesia, ni en ningún miembro manténgase viendo al invisible. Hebreos 11:26-27"
+                                    },
+                                    {
+                                        "titulo": "Dios es fiel",
+                                        "contenido": "Recuerde que en este pacto Dios es fiel a su palabra y jamás la quebrantará. 2ª Timoteo 2:13"
+                                    }
+                                ],
+                                "conclusion": "Ahora sólo resta que usted sea fiel cumpliendo con el compromiso adquirido delante de Dios."
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 4,
+                        "titulo": "¿Por qué bautizarse en la Iglesia de Dios?",
+                        "descripcion": "Importancia del bautismo en nuestra congregación.",
+                        "archivo": "Leccion1-4.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Si usted ha sido de algún grupo evangélico debe analizar detenidamente esta lección, para que entienda porque razón debe ser bautizado en la \"Iglesia de Dios\". Concretemos únicamente en tres puntos para comprender mejor.",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "¡PORQUE ANTERIORMENTE FUIMOS BAUTIZADOS EN UN CUERPO EXTRAÑO!",
+                                "descripcion": "",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Solamente una es la congregación de Dios",
+                                        "contenido": "Según la Palabra de Dios, solamente una es la congregación de Dios, Ester 3:8; Efesios 4:4; Cantares 6:8-9."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Fundada por Jesucristo",
+                                        "contenido": "Quedó fundada por nuestro Señor Jesucristo en Jerusalén en el año 30 D.C. Mateo 16:18."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "Advertencias sobre falsas enseñanzas",
+                                        "contenido": "Cristo anunció que vendrían falsos Cristos, Mateo 24:4-5, falsos profetas Mateo 7:15.\nEl apóstol Pedro anunció que vendrían falsos maestros, 2ª Pedro 2:1,3.\nPablo anunció que vendrían lobos rapaces Hechos 20:29-30.\nJuan también anunció la falsedad religiosa 1ª Juan 4:1 y 2:18."
+                                    }
+                                ],
+                                "tablaIglesias": [
+                                    {
+                                        "nombre": "Iglesia Católica",
+                                        "lugar": "Roma",
+                                        "anio": "538 D.C.",
+                                        "fundador": "Justiniano"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Anabautista",
+                                        "lugar": "Alemania",
+                                        "anio": "1521 D.C.",
+                                        "fundador": "Nicolás Stok"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Luterana",
+                                        "lugar": "Alemania",
+                                        "anio": "1524 D.C.",
+                                        "fundador": "Martín Lutero"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Anglicana",
+                                        "lugar": "Inglaterra",
+                                        "anio": "1533 D.C.",
+                                        "fundador": "Juan Knot"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Episcopal",
+                                        "lugar": "Inglaterra",
+                                        "anio": "1534 D.C.",
+                                        "fundador": "Enrique Octavo"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Unitaria Colarius",
+                                        "lugar": "Alemania",
+                                        "anio": "1540 D.C.",
+                                        "fundador": ""
+                                    },
+                                    {
+                                        "nombre": "Iglesia Bautista",
+                                        "lugar": "Rhodelland",
+                                        "anio": "1639 D.C.",
+                                        "fundador": "Roger William"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Quaqueros",
+                                        "lugar": "Inglaterra",
+                                        "anio": "1648",
+                                        "fundador": "George Fox"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Metodista Episcopal",
+                                        "lugar": "Inglaterra",
+                                        "anio": "1780",
+                                        "fundador": "John Wesley"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Bautista Libre",
+                                        "lugar": "Hawpshre",
+                                        "anio": "1780",
+                                        "fundador": "Benjamín Randall"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Cambellista Cambell",
+                                        "lugar": "Virginia",
+                                        "anio": "1813",
+                                        "fundador": "Alex"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Metodista Reforma",
+                                        "lugar": "Vermont",
+                                        "anio": "1814",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Metodista",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1820",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia de Salvación",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1829",
+                                        "fundador": "Guillermo Both"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Metodista Protestante",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1830",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Mormones",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1830",
+                                        "fundador": "José Smith"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Presbiteriana",
+                                        "lugar": "E.E.U.U",
+                                        "anio": "1840",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Metodista Wesleyana",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1843",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Adventista del 7° día",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1844",
+                                        "fundador": "Helen G. White"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Testigos de Jehová",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1872",
+                                        "fundador": "Charles These Russell"
+                                    },
+                                    {
+                                        "nombre": "Iglesia del Nazareno",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1890",
+                                        "fundador": "Desconocido"
+                                    },
+                                    {
+                                        "nombre": "Iglesia la fe Bahai",
+                                        "lugar": "Persia",
+                                        "anio": "1900",
+                                        "fundador": "Bahai"
+                                    },
+                                    {
+                                        "nombre": "Iglesia de la Profecía Universal",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1903",
+                                        "fundador": "Tomibon"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Alfa y Omega",
+                                        "lugar": "E.E.U.U",
+                                        "anio": "1904",
+                                        "fundador": "Bell Bright"
+                                    },
+                                    {
+                                        "nombre": "Iglesia Pentecostal",
+                                        "lugar": "México",
+                                        "anio": "1912",
+                                        "fundador": "Aarón Joaquín"
+                                    },
+                                    {
+                                        "nombre": "Asambleas de Dios",
+                                        "lugar": "E.E.U.U.",
+                                        "anio": "1917",
+                                        "fundador": "Presbiterianos"
+                                    },
+                                    {
+                                        "nombre": "Misión Cristiana Elim",
+                                        "lugar": "Guatemala",
+                                        "anio": "1961",
+                                        "fundador": "Moisés Ríos"
+                                    }
+                                ],
+                                "conclusion": "La mayoría de grupos religiosos no están de acuerdo en guardar los mandamientos de Dios, según la interpretación que dan a Efesios 2:8, olvidando lo que dice 1ª Juan 2:3,4; además muchas agrupaciones religiosas enseñan que la salvación, no se pierde a pesar de cometer pecado y esto con base en 1ª Juan 2:1, pero olvidan lo que dice Apocalipsis 3:5. Este sistema de creer, da por resultado pastores adúlteros, fornicarios, mundanos, etc. Estos mismos son los que forman nuevas agrupaciones. Estos son los pastores que bautizan a personas sinceras que desean buscar a Dios Prov. 28:9; Judas verso 4."
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "¡Porque por medio del bautismo somos añadidos a la Iglesia de Dios!",
+                                "descripcion": "",
+                                "puntos": [
+                                    {
+                                        "titulo": "El bautismo en cuerpos extraños no tiene valor",
+                                        "contenido": "El bautismo que recibimos en esos cuerpos extraños por ministros que violan los mandamientos de Dios, no tiene valor, es necesario ser bautizado en la Iglesia de Dios, para ser añadido a ella, Hechos 2:41; 1ª Corintios 12:13 y 27."
+                                    },
+                                    {
+                                        "titulo": "El ejemplo de Pablo",
+                                        "contenido": "Aun Pablo, fue necesario que recibiera el bautismo para que ingresara al cuerpo de la Iglesia. Hechos 9:18."
+                                    }
+                                ],
+                                "conclusion": "Esperamos estimado lector, que al estudiar esta lección se haya formado una conciencia clara de lo que requiere nuestro Salvador."
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 5,
+                        "titulo": "Deberes para con Dios",
+                        "descripcion": "Nuestras responsabilidades espirituales con el Creador.",
+                        "archivo": "Leccion1-5.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Nos proponemos en esta lección explicarle al creyente sus deberes para con Dios, considerando los puntos más sobresalientes, los cuales detallamos a continuación:",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "SANTIFICAR EL SEPTIMO DIA, SÁBADO PARA DIOS",
+                                "descripcion": "",
+                                "contenido": "Esperamos que esta lección, sirva para que usted como creyente deseoso de obtener su salvación, su relación con Dios sea más estrecha. Por la Palabra de Dios, sabemos que quien santificó a éste día fue el mismo Creador, y no encontramos en la Palabra de Dios en las Escrituras del Nuevo Pacto un solo versículo en el cual se haga ver que esa santificación y esa bendición se le fuera quitada, Génesis 2:1-2.\n\nEl sábado fue señalado como día de reposo dentro de los Diez Mandamientos que Dios dio a su pueblo. Éxodo 20:1-17.\n\nNuestro Señor explicó que el sábado fue hecho por causa del hombre, Marcos 2:27-28; y él como hombre cuando estuvo en la tierra también lo guardó. Lucas 4:16. Por lo tanto nosotros al hacer pacto con Dios, debemos reconocer la santificación y bendición de ese día para dedicarlo a Dios, Isaías 58:13.\n\nEn los puntos siguientes se explica la forma de cómo santificarlo:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "No ocuparse en trabajos remunerados (Pagados)",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "No ocuparse en trabajos o entretenciones materiales",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "No dedicarse a las diversiones o paseos",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "No hacer viajes con propósitos de paseo",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "e",
+                                        "titulo": "No hacer compras que estén fuera de necesidades impredecibles",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "f",
+                                        "titulo": "No dedicarse al aseo general de la casa",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "g",
+                                        "titulo": "Generalmente el tiempo debe dedicarse a la asistencia del culto",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "h",
+                                        "titulo": "Puede dedicarse a visitar enfermos o a la evangelización",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "i",
+                                        "titulo": "Si no es posible salir de casa debe ocuparse el tiempo orando y leyendo la Palabra de Dios",
+                                        "contenido": ""
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "CONMEMORAR LA MUERTE DEL SEÑOR",
+                                "descripcion": "",
+                                "contenido": "Es una orden de nuestro Señor Jesucristo el hacer memoria de él. Por medio de la Cena del Señor. Lucas 22:19. Por lo tanto se constituye en un deber nuestro el celebrar cada año la \"Cena del Señor\".\n\nEn los puntos siguientes se explica la forma en que se debe hacer:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "",
+                                        "contenido": "Se busca en un calendario judío el 14 del mes de Nisán, como el día principia por la parte oscura, quiere decirse que la fecha exacta en que debe conmemorarse es el 13 de Nisán al finalizar y principiar el 14. Se busca la comparación exacta con el calendario gregoriano que nos rige civilmente, no importa que a veces sea en el mes de marzo o abril. Esto se debe a los reajustes del calendario solar con el lunar."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "",
+                                        "contenido": "En el principio del día 14 de Nisán (a las 6 de la tarde) debemos hacernos presentes en el culto de la Cena del Señor no debemos faltar por ningún motivo secundario."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "",
+                                        "contenido": "Debemos estar preparados espiritualmente para llevar a cabo la participación del pan y del vino. Esta preparación espiritual debe ser durante todo el año y no solamente la noche del 14 de Nisán."
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "",
+                                        "contenido": "Nuestro deber de comer del pan ázimo, símbolo del cuerpo de Cristo y beber el jugo de la vid, símbolo de la sangre de Cristo."
+                                    },
+                                    {
+                                        "letra": "e",
+                                        "titulo": "",
+                                        "contenido": "Por medio de este culto, damos evidencia de dos cosas:\n- Anunciamos la muerte de Cristo hasta que venga.\n- Anunciamos que somos parte del cuerpo de Cristo."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "PRACTICAR EL LAVACRO DE LOS PIES",
+                                "descripcion": "A continuación, se expone la forma en que debe hacerse:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "",
+                                        "contenido": "Concluida la participación del pan y del vino, las hermanas pasan al lugar preparado en seguida los varones, ambos grupos deben hacerlo separadamente."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "",
+                                        "contenido": "El acto consiste en lavarse los pies mutuamente, hermanas con hermanas, y varones con varones. Se usa para ello un lavatorio y una toalla."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "",
+                                        "contenido": "Al momento de efectuar el acto, se puede orar o bien decir palabras alusivas al hermano quien se lava, como, por ejemplo:\n\n\"Hermano nuevamente sus pies son lavados en este 14 de Nisán, procuremos tenerlos limpios porque Jehová aborrece los pies que corren al mal. etc.\""
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "",
+                                        "contenido": "La Iglesia de Dios practica este mandato, porque el Señor Jesús lo ordenó, léase detenidamente en el evangelio según Juan 13:1-17.\nEste acto es muestra de humildad de la Iglesia de Dios. Al ser bautizado debe practicarlo."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 4,
+                                "titulo": "PAGAR AL SEÑOR LOS DIEZMOS",
+                                "descripcion": "",
+                                "contenido": "La costumbre de diezmar la vemos en los hijos de Dios desde el tiempo patriarcal. Abraham el padre de la fe lo practicó, Génesis 14:20.\n\nEn el tiempo levítico, Dios explicó que el diezmo es cosa consagrada a él. Levítico 27:30. Jesucristo lo confirmó en Mateo 23:23.\n\nDesde el momento en que usted ha entendido esta doctrina de que hay que dar a Dios lo que es de Dios, y a César lo que es del César, puede comenzar a cumplir con esto. Mateo 22:21. En seguida explicamos en qué forma se diezma y la finalidad de ello:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Diezmar es dar la décima parte de las bendiciones recibidas de parte de Dios",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "El diezmo es para el uso de las cosas de Dios en todo sentido",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "",
+                                        "contenido": "Al diezmar debemos hacerlo como al Señor le agrada y no como el hombre quiera hacerlo, dejar de darlo significa robar a Dios, Malaquías 3:8-10."
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "",
+                                        "contenido": "No debe confundirse diezmo con ofrenda. La ofrenda es voluntaria, tanto en el día que se quiera dar como la cantidad. El diezmo en cambio es un mandamiento de Dios, que debe darse cuando recibimos bendiciones."
+                                    },
+                                    {
+                                        "letra": "e",
+                                        "titulo": "",
+                                        "contenido": "El diezmo debe darse mensualmente, quincenalmente, semanalmente o anualmente, es decir no hay tiempo especificado para ello, siempre y cuando haya bendiciones."
+                                    },
+                                    {
+                                        "letra": "f",
+                                        "titulo": "",
+                                        "contenido": "Para poder cumplir con él, debemos apartarlo inmediatamente y lo más pronto posible entregarlo a la Iglesia para evitar gastarlo."
+                                    },
+                                    {
+                                        "letra": "g",
+                                        "titulo": "",
+                                        "contenido": "El diezmo se coloca en el sobrecito que está preparado para ello, se debe escribir el nombre del que diezma, la cantidad y la fecha; todo con claridad para que el tesorero lleve el control.\n\nEste hecho no significa tocar trompeta, sino simplemente es un orden establecido."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 6,
+                        "titulo": "Deberes para con el prójimo",
+                        "descripcion": "Amor y servicio hacia nuestros semejantes.",
+                        "archivo": "Leccion1-6.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Enumerar todos los deberes del cristiano para con el prójimo, sería lo ideal, pero por causa del espacio del que disponemos se numerarán algunos a fin de que usted, se forme un concepto amplio en relación de lo que son en parte los deberes para con el prójimo a fin de que los ejercite en su vida de cristiano.\n\nProbablemente en el mundo usted dejó relucir las obras de la carne, como son: pleitos, iras, contiendas, etc. Estos males se encuentran detallados en Gálatas 5:19-21. Sin embargo, ahora que su vida está bajo el proceso de santificación con el propósito de ser adherido al pueblo de Dios, sus frutos deberán ser los frutos del Espíritu Santo. Gálatas 5:22-23, por eso, su primera obligación como cristiano es:",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "SER PACIFICADOR",
+                                "descripcion": "",
+                                "contenido": "Pacificador es una persona que busca siempre la paz con su familia, con sus amigos y con la sociedad en general, Mateo 5:9; por consiguiente, si tiene algún enemigo debe reconciliarse con él, antes de bautizarse Mateo 5:23-26. En resumen, usted debe tener paz con todos los hombres, Romanos 12:18; Hebreos 12:14.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "SER DE LIMPIO CORAZÓN",
+                                "descripcion": "",
+                                "contenido": "Quizá en el mundo usted hizo o deseo mal a su prójimo o hasta pudo haber demandado a alguien ante las autoridades civiles para que lo castigaran, tal vez se valió de algún medio para hacer daño a su prójimo usted debe reconocer que todo esto lo hizo porque no era limpio de corazón, pero ahora que ha conocido el Evangelio de Cristo, él quiere limpiar totalmente su corazón y por eso usted debe actuar con limpieza de sentimientos, para hacer suya la bienaventuranza de Mateo 5:8; para lograr ser de limpio corazón usted debe perdonar, no debe guardar rencor con nadie, pues solo de este modo estará capacitado para pagar con un bien el mal que le hagan, Mateo 5:44-48; Romanos 12:17.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "SER PRUDENTE",
+                                "descripcion": "",
+                                "contenido": "Prudente es virtud que hace prever y evitar males. Uno de los males que afecta a casi toda la humanidad y en ocasiones hasta los miembros de la Iglesia es el chisme, este hábito es contrario a la voluntad de Dios y está prohibido en Levítico 19:16.\n\nNo se pude ser prudente si por medio de nuestra imprudencia dañamos la dignidad de alguien o propagamos algunos comentarios en relación a algo que no estamos autorizados para hacerlo.\n\nExisten personas que dicen \"Les contaré una cosa, pero les advierto que esto no es un chisme\" queriendo decir con esto último que lo que contará es verdad.\n\nChisme es todo aquello que se dice o divulga sin tener ninguna autoridad para hacerlo. El chisme está catalogado como una murmuración y murmuración significa conversación en perjuicio de un asunto. Nuestro Dios prohíbe el chisme, por eso si usted desea ser prudente a fin de agradar a Dios, evite este error.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 4,
+                                "titulo": "NO CRITICAR AL PRÓJIMO",
+                                "descripcion": "",
+                                "contenido": "Uno de los propósitos de nuestro Señor Jesucristo fue el de formar un pueblo singular, Tito 2:11-14. Un pueblo que evidenciara por medio de sus costumbres y su proceder que su deseo es hacer la voluntad de Dios.\n\nLa palabra criticar entre algunas de sus acepciones significa: Censurar, vituperar y es sinónimo de desaprobar, desacreditar.\n\nNingún miembro de la Iglesia de Dios tiene derecho a criticar a alguien, nuestra norma como Iglesia de Dios debe ser: \"Que cada cristiano viva de acuerdo a la palabra de Dios\".\n\nRecuerde que quien critique o critica a alguien, evidencia por este medio que es una persona carente de moral y decencia. No es criticando que todos los hermanos vamos a lograr hacer el mundo a nuestro modo, sino dando un buen ejemplo de testimonio con nuestra vida.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 5,
+                                "titulo": "AYUDAR AL NECESITADO",
+                                "descripcion": "",
+                                "contenido": "Este es un deber que se enseña a través de la parábola del Buen Samaritano, en Lucas 10:33-37, si usted no ha practicado esta clase de servicio con las personas que se lo han demandado, habiendo usted estado en capacidad de hacerlo, es bueno que desde ya comience a ejercitar este deber, se aclara que si no se está en condiciones económicas favorables a fin de ayudar a quien nos solicite un favor de esa índole, bien hará si a esa persona la llevamos en oración ante Dios para que Él la bendiga.",
+                                "puntos": []
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 7,
+                        "titulo": "Deberes espirituales del cristiano",
+                        "descripcion": "Vida de oración, ayuno y comunión con Dios.",
+                        "archivo": "Leccion1-7.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "En la vida mundana posiblemente usted adquirió malas costumbres o vicios, los cuales tuvieron como consecuencia la degeneración de su cuerpo, pero ahora que se ha arrepentido de esa vida, la cual no agrada al Señor y desea consagrarse para hacer la voluntad de nuestro Padre Celestial, debe evitar cualquier clase de vicio.\n\nEs indispensable que conozca las normas relacionadas a la limpieza espiritual de su cuerpo, porque mediante la santificación adquirida en la práctica de la obediencia, usted será templo del Espíritu Santo, 1ª Corintios 6:19.\n\nA continuación, se le describe algunos de los que debe terminantemente evitar:",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "NO PRACTICAR NINGÚN VICIO",
+                                "descripcion": "",
+                                "contenido": "Algunas personas que no quieren consagrar su vida al Señor argumentan, que hacer cualquiera de estas cosas una sola vez no es malo para la vida espiritual, ese modo de pensar es incorrecto, ya que como templo del Espíritu Santo la obligación de todo hijo de Dios es mantenerse alejado de cualquier contaminación de su cuerpo, 1ª Corintios 3:16-17; 10:23.\n\nSi usted practica algún vicio eso será motivo para que no pueda ser bautizado dentro de la Iglesia de Dios, si tiene amigos que lo inducen a algún vicio es mejor que se aparte de ellos y busque aprovechar su tiempo en las cosas de Dios, Proverbios 1:10-16.\n\nEntre los vicios que debe evitar están: Tabaco, licor, drogas, prostitución, juegos prohibidos.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "DEL ARREGLO PERSONAL",
+                                "descripcion": "",
+                                "contenido": "Otras de las partes importantes que usted debe tomar muy en cuenta, si es que su deseo es pertenecer a la Iglesia de Dios, está en su arreglo personal.\n\nNo es que se piense dictar normas, nuestra observación se enfocará desde el punto de vista de la simplicidad que debe mantener el cristiano. Se enfocarán por lo tanto algunos factores que creemos son muy importantes para el buen testimonio ante las demás personas que les rodean.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "ACERCA DEL VESTIDO O ADORNOS",
+                                "descripcion": "",
+                                "contenido": "Así mismo que las mujeres se arreglen decentemente que se vistan con modestia y sencillez, que no se adornen con peinados rebuscados, con oro y joyas o vestidos lujosos. Adórnese más bien con buenas obras como conviene a mujeres que hacen profesión de servir a Dios… (1ª de Timoteo 2:9; Biblia Latinoamericana).\n\nAl abordar primeramente lo relacionado a las mujeres, se ha tomado la traducción de la Biblia Latinoamericana porque se expresa en lengua clara. Del texto se extraen los siguientes tópicos: \"Que las mujeres se arreglen decentemente que se vista con modestia y sencillez\".\n\nDentro del mundo en el cual vivimos tanto diseñadores como fabricantes de telas, frecuentemente sacan al mercado algunas telas que son muy delgadas; se le recomienda a usted hermana, que siente el deseo de lucir algunas telas de esa clase, su vestido sea lo suficientemente decoroso a fin de evitar ser el blanco de comentarios de diversa índole tanto de los hombres, como de las mujeres.\n\nEvite que sus vestidos sean confeccionados ceñidos a su cuerpo, sino con medidas que a juicio suyo sean dignas de la indumentaria de una mujer que es Templo del Espíritu Santo. Lo mismo se puede decir acerca del largo de ellos, trate siempre de que sea adecuado a fin de evitar los extremos, si una persona que pertenece al cuerpo del Señor viste deshonestamente lo que está haciendo es profanando el templo del Espíritu Santo, pues se convierte en instrumento de satanás para provocar la concupiscencia del sexo opuesto.\n\nVivir deshonestamente significa vivir conforme a la carne lo cual significa no haber muerto a los deseos mundanos (Romanos 6:11-13) La persona que busca a Dios debe enemistarse con el costumbrismo de maldad del mundo.",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "Que no se adornen con peinados rebuscados",
+                                        "contenido": "Sobrada dádiva arroja esta parte a fin de enfatizar que la mujer cristiana debe peinarse no pensando en inventar formas diferentes de peinado, en otras palabras, evite los peinados rebuscados."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "Con oro, joyas y vestidos lujosos",
+                                        "contenido": "El cristiano que se adorna con joyas sinceramente hablando no lo hace con el propósito de que con su aspecto las demás personas alaben al Señor, sino para que le alaben a él.\n\nSi un cristiano cae bajo esta condición lo único que conseguirá será poner en desacredito a la Iglesia de Dios, pues las personas que la observan pensarán que nuestra Iglesia es una iglesia de tantas que se dicen ser obedientes a la Biblia y no lo son, claro está que cuando se hace mención de joyas, se está haciendo referencia a aquella clase de adornos que son innecesarios, tales como: aretes, pulseras (esclavas) collares, anillos, etc."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "Evite el uso de pinturas faciales, para el cabello y para las uñas",
+                                        "contenido": "Lo que desea dar a entender con este título es que la persona de la Iglesia de Dios sea sincera y sin malicia, tanto para consigo misma como para Dios.\n\nEs muy probable que esta costumbre la haya practicado en el mundo por causa de la vanidad (Romanos 8: 5a) porque sin duda quería lucirse y a la vez agradar al mundo, el cual está lleno de concupiscencia. Hoy sin embargo, usted formará parte del pueblo del Señor, por lo cual se hace necesario que desde este momento su deseo sea agradar al Señor y no a los hombres 1ª Juan 2:16."
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 8,
+                        "titulo": "De los deberes para con el hogar",
+                        "descripcion": "Responsabilidades familiares del cristiano.",
+                        "archivo": "Leccion1-8.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Los deberes y responsabilidades que cada uno de los Cónyuges tiene para velar por la estabilidad de su hogar son bastantes. Sin embargo, aquí le enumeraremos algunos de los que más le ayudarán a mantener el equilibrio moral y espiritual de su hogar.",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "GUARDAR CELOSAMENTE LA ARMONÍA Y LA FIDELIDAD CONYUGAL",
+                                "descripcion": "",
+                                "contenido": "La palabra de Dios ordena tener cuidado primeramente de nuestra propia familia. Descuidar la casa (familia) es lo mismo que caer en el pecado de negar la fe. 1ª Timoteo 5:8. La parte más importante para la estabilidad en el hogar es cumplir todas sus obligaciones para con el cónyuge. La persona que siendo de la Iglesia de Dios tiene cónyuge infiel debe mayor responsabilidad en el bienestar de su hogar para que de ese modo el incrédulo se convierta al Señor; 1ª Corintios 7:16; 1ª Pedro 3:1.\n\nSi ambos esposos son de la Iglesia, deberán luchar unidos a fin de guardar la estabilidad conyugal, es decir, que sus relaciones en todo sentido deberán ser de mutuo consentimiento como Dios lo ordena Efesios 5:22-23.\n\nEl esposo debe amar a su esposa, no debe abusar de la autoridad que la Escritura le ha concedido. En la misma manera, la esposa no deberá atenerse a que su esposo es cristiano y que por eso tiene la obligación de soportarle su mala conducta y el incumplimiento de sus deberes. La sujeción y la autoridad combinadas hacen un hogar feliz, por consiguiente, usted que estudia esta lección debe colocarse en el lugar que le corresponde.\n\nTambién debe evitar los celos, la inconformidad, las incomprensiones, las expresiones ofensivas y todas aquellas palabras o acciones que tengan como propósito herir a su cónyuge. Nunca podrá ser un buen cristiano o una buena cristiana si no es buen esposo o buena esposa.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "VELAR PORQUE EL HOGAR PERMANEZCA EN UN ALTO NIVEL ESPIRITUAL",
+                                "descripcion": "Es un deber del cristiano evitar que las costumbres mundanas entren a su hogar, tales como:",
+                                "puntos": [
+                                    {
+                                        "titulo": "El mal uso de Radioreceptores",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "titulo": "El mal uso de televisores (es más recomendable que no lo tenga)",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "titulo": "El uso de modas deshonestas",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "titulo": "Asistir o celebrar fiestas de las que el mundo acostumbra, tales como cumpleaños, aniversarios etc",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "titulo": "La inclinación a cualquier deporte",
+                                        "contenido": ""
+                                    },
+                                    {
+                                        "titulo": "El uso de palabras torpes",
+                                        "contenido": ""
+                                    }
+                                ],
+                                "conclusion": "Y así, todas aquellas costumbres que estén reñidas con el carácter moral de los cristianos. En el hogar se debe procurar un ambiente de paz y alabanza la Biblia debe ser el eje de toda conversación, en el hogar no debe faltar la santidad, la oración, la lectura de la palabra de Dios, los himnos, etc. Colosenses 3:16"
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "EDUCAR A LOS NIÑOS EN LAS ENSEÑANZAS DE DIOS",
+                                "descripcion": "",
+                                "contenido": "Todo padre cristiano debe tener especial cuidado en la instrucción de sus hijos como lo ordena Proverbios 22:6 diariamente debe dedicar un pequeño tiempo a la instrucción de ellos mediante la palabra de Dios, ore con ellos, cante con ellos, viva en paz, amor y respeto con ellos.\n\nLa instrucción hacia ellos debe hacerla constantemente a fin de que crezcan siendo dirigidos por las normas de las Sagradas Escrituras.\n\nNo les enseñe la Doctrina con irritación. Efesios 6:4",
+                                "puntos": []
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 9,
+                        "titulo": "Costumbres religiosas",
+                        "descripcion": "Prácticas y tradiciones de nuestra fe.",
+                        "archivo": "Leccion1-9.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Es probable que en el mundo haya practicado ciertas costumbres religiosas que de acuerdo al pensar suyo eran correctas y piadosas, sin embargo, hoy que desea pertenecer a la Iglesia de Dios, usted debe aceptar que algunas de ellas son contrarias a la voluntad de Dios. En esta lección se le dan algunas indicaciones a las cuales deberá sujetarse cuando se le presente algún caso de los que a continuación se le indican:",
+                        "secciones": [
+                            {
+                                "numero": 1,
+                                "titulo": "NO VESTIR DE LUTO POR MUERTO",
+                                "descripcion": "",
+                                "contenido": "La palabra \"luto\" significa: conjunto de signos exteriores de duelo: en vestidos, adornos, etc.\n\nEn el mundo hay una costumbre muy aceptada relacionada a que cuando una persona muere, los familiares se visten de negro por creer que vestirse de esa manera es algo noble y justo; la realidad es que no debe confundirse el pesar que se siente por el fallecimiento de una persona con el atavío simple de color negro.\n\nSe le recomienda que cuando uno de sus familiares muera no se vista de color negro en señal de duelo.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 2,
+                                "titulo": "LA PROHIBICIÓN DE DIOS",
+                                "descripcion": "",
+                                "contenido": "Nuestro Dios nunca ha permitido que sus hijos tengan las mismas prácticas que en el mundo tienen, pues el pueblo de Dios es un pueblo santo, Deuteronomio 14:1-2; Levítico 19:28.\n\nLa Iglesia de Dios por ser un pueblo Santo e hijos de Luz (Romanos 13:11-12) tiene una esperanza, la cual no tiene el mundo (Juan 11:25) ya que la muerte es una ley dada por Dios a los humanos, Génesis 3:19.\n\nOtra recomendación que se le hace es la siguiente:\n\nEvite el uso de candelas, coronas, celebración de novenarios y cabos de años, etc. Porque son costumbres inventadas por los hombres y porque Dios nos ordena: \"No aprender el camino de las gentes\" Jeremías 10:2.",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 3,
+                                "titulo": "AL MORIR UN FAMILIAR SUYO QUE SEA MIEMBRO DE LA IGLESIA DE DIOS",
+                                "descripcion": "Y que usted ejerza autoridad familiar; deberá actuar con toda prudencia y sabiduría siguiendo las indicaciones siguientes:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "",
+                                        "contenido": "No permita que le coloquen candelas, crucifijos, ángeles y otra clase de imágenes."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "",
+                                        "contenido": "No permita que le hagan alguna celebración religiosa de las que el mundo acostumbra."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "",
+                                        "contenido": "Pídale fuerza espiritual a Dios para no extremarse en sus manifestaciones de dolor."
+                                    },
+                                    {
+                                        "letra": "d",
+                                        "titulo": "",
+                                        "contenido": "El color de su vestido deberá ser corriente."
+                                    },
+                                    {
+                                        "letra": "e",
+                                        "titulo": "",
+                                        "contenido": "En la sepultura no deberá colocar ninguna cruz o figura que fomente la idolatría; si no una señal simple que allí yace un difunto."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 4,
+                                "titulo": "AL MORIR UN FAMILIAR QUE NO SEA DE LA IGLESIA",
+                                "descripcion": "Siga las siguientes indicaciones:",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "",
+                                        "contenido": "Si le piden su parecer, insinúe la mejor forma de proceder."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "",
+                                        "contenido": "No trate de imponer sus ideas."
+                                    },
+                                    {
+                                        "letra": "c",
+                                        "titulo": "",
+                                        "contenido": "En último caso deje que los demás familiares de mayor autoridad actúen como ellos deseen."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 5,
+                                "titulo": "CUANDO LO INVITEN A UN VELORIO",
+                                "descripcion": "",
+                                "puntos": [
+                                    {
+                                        "letra": "a",
+                                        "titulo": "",
+                                        "contenido": "No debe vestir con ropa de color negro, debe usar colores discretos para evitar ser escándalo a las demás personas asistentes."
+                                    },
+                                    {
+                                        "letra": "b",
+                                        "titulo": "",
+                                        "contenido": "Acompañar prudentemente, tanto en el velorio como en el entierro procurando dar palabras de consuelo a los dolientes y si es posible hábleles de la palabra de Dios con palabras suaves, sin tratar de imponer su fe o sus ideas a las demás personas."
+                                    }
+                                ]
+                            },
+                            {
+                                "numero": 6,
+                                "titulo": "FIESTAS NO RECONOCIDAS",
+                                "descripcion": "",
+                                "contenido": "Las siguientes fiestas son mandamientos de hombres: Semana Santa, Día de la Cruz, Día de los Difuntos, Días Feriados, Día del Pastor, Día de la Biblia, Día del haber, La Navidad, 31 de diciembre, 6 de enero y todas las demás festividades inventadas por el mundo pagano. Marcos 7:7.\n\nLa Iglesia de Dios solamente reconoce el Santo sábado y la Cena del Señor como días festivos.",
+                                "puntos": []
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 10,
+                        "titulo": "Responsabilidades civiles del cristiano",
+                        "descripcion": "Nuestro rol como ciudadanos y cristianos.",
+                        "archivo": "Leccion1-10.php",
+                        "disponible": true,
+                        "objetivo": "",
+                        "introduccion": "Gálatas 5:19-21, Efesios 4:17, Proverbios 1:10-11, 15, 19",
+                        "secciones": [
+                            {
+                                "numero": 4,
+                                "titulo": "ACUDIR A CENTROS DE VOTACIÓN",
+                                "descripcion": "Emitir voto según dictado de conciencia",
+                                "puntos": []
+                            },
+                            {
+                                "numero": 5,
+                                "titulo": "ACERCA DE LOS SÍMBOLOS PATRIOS",
+                                "descripcion": "Respetar sin adorar. Mateo 4:10",
+                                "puntos": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "numero": 11,
+                "titulo": "Asuntos varios",
+                "descripcion": "Temas diversos de importancia doctrinal.",
+                "archivo": "Leccion1-11.php",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "",
+                "secciones": [
+                    {
+                        "numero": 1,
+                        "titulo": "EVITAR COMPRAR BILLETES DE LOTERÍA O JUEGOS DE AZAR",
+                        "descripcion": "1ª Timoteo 6:9-10, Colosenses 3:5-6",
+                        "puntos": [
+                            {
+                                "titulo": "Razones",
+                                "contenido": "Promueve la avaricia\nLa avaricia es idolatría"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 2,
+                        "titulo": "NO COMERCIAR CON MERCANCÍA QUE FOMENTE",
+                        "descripcion": "",
+                        "puntos": [
+                            {
+                                "titulo": "Prohibiciones",
+                                "contenido": "Vicio (cigarrillos, licores, drogas)\nIdolatría (imágenes, rosarios, escapularios)\nVanidad (lápiz labial, tintes, pinturas)\nLiteratura morbosa"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 3,
+                        "titulo": "NO CRIAR NI NEGOCIAR ANIMALES INMUNDOS",
+                        "descripcion": "Cerdos, conejos, patos para consumo. Permitidos: Perros, gatos, caballos para uso doméstico",
+                        "puntos": []
+                    },
+                    {
+                        "numero": 4,
+                        "titulo": "OTRAS PROHIBICIONES",
+                        "descripcion": "Dios prohíbe la sangre de animales. Génesis 9:4-5, Levítico 17:10, Deuteronomio 12:23-25",
+                        "puntos": []
+                    }
+                ]
+            },
+            {
+                "numero": 12,
+                "titulo": "Deberes del cristiano para con la Iglesia",
+                "descripcion": "Compromisos con el cuerpo de Cristo.",
+                "archivo": "Leccion1-12.php",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "",
+                "secciones": [
+                    {
+                        "numero": 1,
+                        "titulo": "RESPETAR EL MINISTERIO DE LA IGLESIA",
+                        "descripcion": "Hebreos 13:17, 2ª Corintios 13:11, 1ª Pedro 3:8",
+                        "puntos": [
+                            {
+                                "titulo": "Instrucciones",
+                                "contenido": "Cumplir acuerdos de sesión o Concilio\nReportar faltas graves por escrito\nEvitar anónimos"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 2,
+                        "titulo": "DE LA HONESTIDAD Y REVERENCIA AL DECORO Y RESPETO",
+                        "descripcion": "Eclesiastés 5:1-2, Salmo 46:10",
+                        "puntos": [
+                            {
+                                "titulo": "Recomendaciones",
+                                "contenido": "Guardar silencio en la Casa de Oración\nNo entrar y salir sin motivo justificado\nMujeres con cabeza cubierta\nCon bebés ocupar últimas bancas"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 3,
+                        "titulo": "PROPAGAR EL EVANGELIO",
+                        "descripcion": "Lucas 24:47, Juan 17:20",
+                        "puntos": [
+                            {
+                                "titulo": "Recomendaciones",
+                                "contenido": "Aprender y dominar la doctrina\nAprovechar toda oportunidad\nNo sentir vergüenza"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 4,
+                        "titulo": "ASISTIR REGULARMENTE A LOS CULTOS",
+                        "descripcion": "Salmo 133:1, Mateo 18:20, 1ª Corintios 14:26, 1ª Corintios 12:27, Efesios 4:27, Mateo 26:41",
+                        "puntos": [
+                            {
+                                "titulo": "Beneficios",
+                                "contenido": "Allí envía Jehová bendición y vida eterna\nJesucristo está presente\nSon para edificación\nMantiene comunión del cuerpo de Cristo"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "numero": 13,
+                "titulo": "Privilegios del cristiano en la Iglesia",
+                "descripcion": "Bendiciones y derechos en la congregación.",
+                "archivo": "Leccion1-13.php",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "",
+                "secciones": [
+                    {
+                        "numero": 1,
+                        "titulo": "LOS VARONES BAUTIZADOS",
+                        "descripcion": "",
+                        "puntos": [
+                            {
+                                "titulo": "Privilegios",
+                                "contenido": "Preparación mediante manual establecido\nAscensos según Reglamento Interno"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 2,
+                        "titulo": "LA MUJER NO FORMARÁ PARTE DEL MINISTERIO",
+                        "descripcion": "2ª Pedro 1:21, 1ª Timoteo 2:12-14",
+                        "puntos": [
+                            {
+                                "titulo": "Roles permitidos",
+                                "contenido": "Visitar hogares, especialmente enfermos\nObras de caridad\nManifestar ideas por escrito a Directiva\nParticipar en Escuela Sabática cuando se le conceda palabra"
+                            }
+                        ]
+                    },
+                    {
+                        "numero": 3,
+                        "titulo": "NO PROMOVER DIVISIONES",
+                        "descripcion": "Génesis 3:14, 24-23, 1ª Corintios 1:11-13, 2ª Corintios 12:20, Santiago 2:9",
+                        "puntos": [
+                            {
+                                "titulo": "Recomendaciones",
+                                "contenido": "Presentar inconformidades por escrito\nEvitar formar bandos por simpatía a predicadores\nCarta clara, precisa, con fecha, dirección y firma"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "numero": 14,
+                "titulo": "Sanciones establecidas para el cristiano",
+                "descripcion": "Disciplina y orden en la Iglesia.",
+                "archivo": "Leccion1-14.php",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "La Iglesia no permite que el pecado reine en la congregación",
+                "secciones": [
+                    {
+                        "numero": 1,
+                        "titulo": "Recompensa por obediencia",
+                        "descripcion": "Juan 3:16, Apocalipsis 22:14, Apocalipsis 22:12",
+                        "puntos": []
+                    },
+                    {
+                        "numero": 2,
+                        "titulo": "Castigo por desobediencia",
+                        "descripcion": "Jeremías 2:19, Mateo 25:41, Romanos 8:6",
+                        "puntos": []
+                    },
+                    {
+                        "numero": 3,
+                        "titulo": "Cristo juzgará",
+                        "descripcion": "Hechos 10:42, Juan 12:48, 1ª Corintios 4:5, 2ª Corintios 5:10",
+                        "puntos": []
+                    },
+                    {
+                        "numero": 4,
+                        "titulo": "Autoridad de la Iglesia para desligar",
+                        "descripcion": "Mateo 18:17, 1ª Corintios 5:1-5, 6, 13, 1ª Timoteo 6:3-5, Efesios 4:11-12, Hebreos 13:17",
+                        "puntos": []
+                    }
+                ]
+            },
+            {
+                "numero": 15,
+                "titulo": "De las diversiones",
+                "descripcion": "Guía sobre entretenimiento y actividades recreativas.",
+                "archivo": "Leccion1-15.php",
+                "disponible": true
+            },
+            {
+                "numero": 98,
+                "titulo": "Test Manual 98",
+                "descripcion": "Manual test",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "",
+                "secciones": []
+            },
+            {
+                "numero": 99,
+                "titulo": "Test Save 99",
+                "descripcion": "Testing if save works",
+                "disponible": true,
+                "objetivo": "",
+                "introduccion": "",
+                "secciones": []
+            }
+        ]
+    },
+    {
+        "id": "puntos_fe",
+        "nombre": "Puntos de Fe",
+        "descripcion": "Las 37 doctrinas fundamentales de nuestra fe",
+        "icono": "book-fill",
+        "lecciones": [
+            {
+                "numero": 1,
+                "titulo": "Las Sagradas Escrituras",
+                "descripcion": "Fundamento de nuestra fe y doctrina.",
+                "archivo": "Punto1.php",
+                "disponible": false
+            },
+            {
+                "numero": 2,
+                "titulo": "Dios el Padre",
+                "descripcion": "La naturaleza y atributos de Dios Padre.",
+                "archivo": "Punto2.php",
+                "disponible": false
+            },
+            {
+                "numero": 3,
+                "titulo": "La preexistencia del hijo de Dios",
+                "descripcion": "Cristo antes de su encarnación.",
+                "archivo": "Punto3.php",
+                "disponible": false
+            },
+            {
+                "numero": 4,
+                "titulo": "Jesús el hijo de Dios",
+                "descripcion": "La vida y ministerio terrenal de Cristo.",
+                "archivo": "Punto4.php",
+                "disponible": false
+            },
+            {
+                "numero": 5,
+                "titulo": "La muerte y resurrección de Cristo",
+                "descripcion": "El sacrificio redentor y la victoria sobre la muerte.",
+                "archivo": "Punto5.php",
+                "disponible": false
+            },
+            {
+                "numero": 6,
+                "titulo": "El Espíritu Santo",
+                "descripcion": "La tercera persona de la Deidad.",
+                "archivo": "Punto6.php",
+                "disponible": false
+            },
+            {
+                "numero": 7,
+                "titulo": "Satanás",
+                "descripcion": "El origen y naturaleza del enemigo.",
+                "archivo": "Punto7.php",
+                "disponible": false
+            },
+            {
+                "numero": 8,
+                "titulo": "La caída del hombre",
+                "descripcion": "El pecado original y sus consecuencias.",
+                "archivo": "Punto8.php",
+                "disponible": false
+            },
+            {
+                "numero": 9,
+                "titulo": "El plan de salvación",
+                "descripcion": "El proyecto eterno de redención divina.",
+                "archivo": "Punto9.php",
+                "disponible": false
+            },
+            {
+                "numero": 10,
+                "titulo": "Aceptando a Jesucristo",
+                "descripcion": "El camino de la conversión verdadera.",
+                "archivo": "Punto10.php",
+                "disponible": false
+            },
+            {
+                "numero": 11,
+                "titulo": "El bautismo",
+                "descripcion": "Simbolismo y significado del bautismo en agua.",
+                "archivo": "Punto11.php",
+                "disponible": false
+            },
+            {
+                "numero": 12,
+                "titulo": "Mundanalidad",
+                "descripcion": "Separación del mundo y sus caminos.",
+                "archivo": "Punto12.php",
+                "disponible": false
+            },
+            {
+                "numero": 13,
+                "titulo": "Hábitos impuros y corrompidos",
+                "descripcion": "Vida de santidad y pureza.",
+                "archivo": "Punto13.php",
+                "disponible": false
+            },
+            {
+                "numero": 14,
+                "titulo": "Lucha carnal",
+                "descripcion": "Victoria sobre las pasiones terrenales.",
+                "archivo": "Punto14.php",
+                "disponible": false
+            },
+            {
+                "numero": 15,
+                "titulo": "Los diez mandamientos",
+                "descripcion": "La ley moral de Dios.",
+                "archivo": "Punto15.php",
+                "disponible": false
+            },
+            {
+                "numero": 16,
+                "titulo": "El sábado",
+                "descripcion": "El día de reposo del Señor.",
+                "archivo": "Punto16.php",
+                "disponible": false
+            },
+            {
+                "numero": 17,
+                "titulo": "La práctica de la oración",
+                "descripcion": "Comunión personal con Dios.",
+                "archivo": "Punto17.php",
+                "disponible": false
+            },
+            {
+                "numero": 18,
+                "titulo": "Oración por los enfermos",
+                "descripcion": "El ministerio de sanidad divina.",
+                "archivo": "Punto18.php",
+                "disponible": false
+            },
+            {
+                "numero": 19,
+                "titulo": "El ayuno",
+                "descripcion": "Disciplina espiritual y búsqueda de Dios.",
+                "archivo": "Punto19.php",
+                "disponible": false
+            },
+            {
+                "numero": 20,
+                "titulo": "La Cena del Señor",
+                "descripcion": "Memorial de la muerte de Cristo.",
+                "archivo": "Punto20.php",
+                "disponible": false
+            },
+            {
+                "numero": 21,
+                "titulo": "El lavacro de pies",
+                "descripcion": "Ordenanza de humildad y servicio.",
+                "archivo": "Punto21.php",
+                "disponible": false
+            },
+            {
+                "numero": 22,
+                "titulo": "El matrimonio",
+                "descripcion": "Institución divina y sagrada.",
+                "archivo": "Punto22.php",
+                "disponible": false
+            },
+            {
+                "numero": 23,
+                "titulo": "La muerte del humano",
+                "descripcion": "El estado de los muertos.",
+                "archivo": "Punto23.php",
+                "disponible": false
+            },
+            {
+                "numero": 24,
+                "titulo": "La resurrección del humano",
+                "descripcion": "La esperanza de vida eterna.",
+                "archivo": "Punto24.php",
+                "disponible": false
+            },
+            {
+                "numero": 25,
+                "titulo": "La ley de alimentación",
+                "descripcion": "Principios bíblicos de nutrición.",
+                "archivo": "Punto25.php",
+                "disponible": false
+            },
+            {
+                "numero": 26,
+                "titulo": "El nombre de la Iglesia",
+                "descripcion": "Identidad bíblica de la congregación.",
+                "archivo": "Punto26.php",
+                "disponible": false
+            },
+            {
+                "numero": 27,
+                "titulo": "La organización de la Iglesia",
+                "descripcion": "Estructura y orden eclesiástico.",
+                "archivo": "Punto27.php",
+                "disponible": false
+            },
+            {
+                "numero": 28,
+                "titulo": "El diezmo y las ofrendas",
+                "descripcion": "Mayordomía fiel de los recursos.",
+                "archivo": "Punto28.php",
+                "disponible": false
+            },
+            {
+                "numero": 29,
+                "titulo": "La profecía y señales de su cumplimiento",
+                "descripcion": "Cumplimiento de las profecías bíblicas.",
+                "archivo": "Punto29.php",
+                "disponible": false
+            },
+            {
+                "numero": 30,
+                "titulo": "El reino de Dios",
+                "descripcion": "El gobierno divino sobre la tierra.",
+                "archivo": "Punto30.php",
+                "disponible": false
+            },
+            {
+                "numero": 31,
+                "titulo": "El mensaje del tercer ángel",
+                "descripcion": "La advertencia final al mundo.",
+                "archivo": "Punto31.php",
+                "disponible": false
+            },
+            {
+                "numero": 32,
+                "titulo": "El recogimiento o retorno de Israel",
+                "descripcion": "Restauración del pueblo elegido.",
+                "archivo": "Punto32.php",
+                "disponible": false
+            },
+            {
+                "numero": 33,
+                "titulo": "Las siete últimas plagas",
+                "descripcion": "Juicios finales sobre la tierra.",
+                "archivo": "Punto33.php",
+                "disponible": false
+            },
+            {
+                "numero": 34,
+                "titulo": "La segunda venida de Cristo",
+                "descripcion": "El glorioso retorno del Señor.",
+                "archivo": "Punto34.php",
+                "disponible": false
+            },
+            {
+                "numero": 35,
+                "titulo": "El reino de mil años de Cristo",
+                "descripcion": "El milenio de paz y justicia.",
+                "archivo": "Punto35.php",
+                "disponible": false
+            },
+            {
+                "numero": 36,
+                "titulo": "El castigo final",
+                "descripcion": "El juicio eterno de los impíos.",
+                "archivo": "Punto36.php",
+                "disponible": false
+            },
+            {
+                "numero": 37,
+                "titulo": "El reino eterno",
+                "descripcion": "La morada celestial para siempre.",
+                "archivo": "Punto37.php",
+                "disponible": false
+            }
+        ]
+    }
+]

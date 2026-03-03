@@ -1,0 +1,37 @@
+[
+    {
+        "id": "69961b2a07f54",
+        "nombre": "radio",
+        "email": "fernando.penate24@itca.edu.sv",
+        "gravatar_hash": "ff370c3003482be0069bdc358e0f5da4",
+        "fecha": "2026-02-18 21:03",
+        "mensaje": "Curso B\u00e1sico de PHP: Instalaci\u00f3n, Fundamentos y Operadores",
+        "respuestas": [
+            {
+                "id": "69961b3eebbeb",
+                "nombre": "jose",
+                "email": "jose@gmail.com",
+                "gravatar_hash": "3d56face555bed51f9ecd38957998286",
+                "fecha": "2026-02-18 21:04",
+                "mensaje": "alabaza",
+                "es_admin": false
+            }
+        ]
+    },
+    {
+        "id": "65ccc87654321",
+        "nombre": "Bienvenida",
+        "fecha": "2026-02-14",
+        "mensaje": "\u00a1Bienvenidos al foro de la comunidad! Dejen aqu\u00ed sus dudas y comentarios.",
+        "respuestas": [
+            {
+                "id": "699167e0c94b3",
+                "nombre": "Administraci\u00f3n",
+                "email": "fercho@admin.com",
+                "fecha": "2026-02-15 07:29",
+                "mensaje": "gracccias por ver nuestro sistema",
+                "es_admin": true
+            }
+        ]
+    }
+]

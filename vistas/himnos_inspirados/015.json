@@ -1,0 +1,32 @@
+{
+    "id": 15,
+    "numero": 15,
+    "titulo": "Protagonistas de la historia",
+    "departamento": "distrito7",
+    "artista": "Jóvenes Distrito 7",
+    "letra": [
+        "1",
+        "Cuando te doy la mano yo siento esa paz,",
+        "Sonriendo juntos, adorando al Señor,",
+        "Nueva vida empezó,",
+        "Escribiendo la historia, exaltando siempre a Dios,",
+        "Como los grandes ejemplos del ayer,",
+        "Hoy yo quiero hacer historia.",
+        "",
+        "CORO",
+        "Tener la fe de Abraham,",
+        "alcanzando la fe sin desmayar,",
+        "Ganar batallas y cantar,",
+        "Ser conforme a tu corazón como David,",
+        "Siendo fiel como Daniel,",
+        "Protagonista de la historia quiero ser.",
+        "",
+        "2",
+        "Este mundo necesita de su luz y de su paz,",
+        "Quiero ser un instrumento de tu amor,",
+        "Escribiendo la historia, exaltando siempre a Dios,",
+        "Como los grandes ejemplos del ayer,",
+        "Hoy yo quiero hacer historia."
+    ],
+    "audio": "vistas/audio_himnos_inspirados/15.mp3"
+}

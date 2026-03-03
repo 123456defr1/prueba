@@ -1,0 +1,32 @@
+{
+    "id": 3,
+    "numero": 3,
+    "titulo": "\"¿Por qué divides?\"",
+    "departamento": "general",
+    "artista": "Autor(es): Hno. Santos Durán",
+    "letra": [
+        "1",
+        "Tristeza, hay luto y conmoción,",
+        "Lágrimas, llanto y dolor,",
+        "Hermanos que se han ido,",
+        "Y a la Iglesia han dividido,",
+        "A Dios esto no le agrada,",
+        "Ay al que al pequeño caer haga,",
+        "Mejor le hubiera sido hundirse en el mar",
+        "",
+        "CORO",
+        "¿Por qué hacen eso?",
+        "¿Por qué han dividido a la Iglesia del Señor?",
+        "¿Por qué hacen tanto daño y no quieren parar?",
+        "Basta ya, ya no sigan más.",
+        "",
+        "2",
+        "Como cantaremos en tierra extraña,",
+        "Casas de oración están cerradas,",
+        "Es algo alarmante y no tiene explicación,",
+        "A Dios esto no le agrada,",
+        "Ay al que al pequeño caer haga",
+        "Mejor le hubiera sido hundirse en el mar"
+    ],
+    "audio": ""
+}

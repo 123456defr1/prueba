@@ -1,0 +1,941 @@
+/* ====================
+   Estilos generales
+   ==================== */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: 'Roboto', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* Espacio y padding entre secciones */
+section {
+    padding: 60px 0;
+    margin-bottom: 60px;
+    box-sizing: border-box;
+}
+
+/* Para móviles */
+@media (max-width: 768px) {
+    section {
+        padding: 40px 0;
+        margin-bottom: 40px;
+    }
+}
+
+/* ====================
+   Pantalla principal (Hero)
+   ==================== */
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("/iglesia/vistas/Imagenes/Jovenes/2.jpg") center center no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 5vw;
+    color: #fff;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    text-align: right;
+    max-width: 90%;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin: 0 0 10px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    margin: 0 0 20px;
+}
+
+.scroll-hint {
+    font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+    opacity: 0.8;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ====================
+   Sección Escuela Actual
+   ==================== */
+.escuela {
+    position: relative;
+    min-height: 100vh;
+    background: url("/iglesia/vistas/Imagenes/Jovenes/99.png") center center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 5vw;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.escuela-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.escuela-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 40px;
+    flex-wrap: wrap;
+    z-index: 2;
+}
+
+.escuela-content {
+    flex: 1 1 50%;
+    text-align: left;
+    max-width: 600px;
+}
+
+.escuela-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 10px;
+}
+
+.escuela-subtitle {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.escuela-text {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.escuela-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn.leer {
+    background-color: #1E4E59;
+    color: #fff;
+}
+
+.btn.leer:hover {
+    background-color: #163b44;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 78, 89, 0.4);
+}
+
+.btn.mas {
+    background-color: #741d2d;
+    color: #fff;
+}
+
+.btn.mas:hover {
+    background-color: #5a1522;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(116, 29, 45, 0.4);
+}
+
+.escuela-cover {
+    flex: 1 1 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.escuela-cover img {
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.escuela-cover img:hover {
+    transform: scale(1.05);
+}
+
+/* ====================
+   SECCIÓN FULLSCREEN DEPARTAMENTOS
+   ==================== */
+.departamentos-fullscreen {
+    background: #000;
+}
+
+.fullscreen-header {
+    text-align: center;
+    padding: 80px 20px 40px;
+    background: linear-gradient(180deg, #000 0%, #0f0f23 100%);
+}
+
+.fullscreen-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 50%, #4facfe 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+.fullscreen-subtitle {
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    color: #b0b0b0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Cada sección de departamento ocupa toda la pantalla */
+.dept-fullscreen-section {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+}
+
+/* Colores de fondo por departamento */
+.dept-fullscreen-section.dept-juvenil {
+    background: linear-gradient(135deg, #001a2e 0%, #002d4d 100%);
+}
+
+.dept-fullscreen-section.dept-femenil {
+    background: linear-gradient(135deg, #2d0a1f 0%, #4d1136 100%);
+}
+
+.dept-fullscreen-section.dept-infantil {
+    background: linear-gradient(135deg, #0f2d1a 0%, #1a4d2e 100%);
+}
+
+/* Container principal con dos columnas */
+.dept-fullscreen-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    gap: 60px;
+    align-items: center;
+}
+
+@media (max-width: 1024px) {
+    .dept-fullscreen-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 20px;
+    }
+}
+
+/* Columna de Imagen */
+.dept-image-column {
+    position: relative;
+    height: 600px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 1024px) {
+    .dept-image-column {
+        height: 400px;
+    }
+}
+
+.dept-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.dept-image-column:hover .dept-hero-img {
+    transform: scale(1.05);
+}
+
+.dept-hero-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 3px dashed rgba(255, 255, 255, 0.2);
+}
+
+.dept-hero-placeholder i {
+    font-size: 6rem;
+    margin-bottom: 20px;
+    opacity: 0.6;
+}
+
+.dept-hero-placeholder p {
+    font-size: 1.5rem;
+    text-align: center;
+    opacity: 0.7;
+}
+
+/* Columna de Información */
+.dept-info-column {
+    color: #fff;
+}
+
+.dept-header-info {
+    margin-bottom: 40px;
+}
+
+.dept-label {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dept-title {
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+/* Colores de título por departamento */
+.dept-juvenil .dept-title {
+    background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dept-femenil .dept-title {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dept-infantil .dept-title {
+    background: linear-gradient(135deg, #a8ff78 0%, #78ffd6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Secciones */
+.dept-sections {
+    margin-bottom: 40px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.section-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.section-tag {
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.section-tag:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Actividades y Eventos */
+.dept-activities {
+    margin-top: 30px;
+}
+
+.sabbath-schools-section {
+    margin-bottom: 30px;
+}
+
+.activities-list,
+.events-list {
+    margin-bottom: 30px;
+}
+
+.activity-item,
+.event-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.activity-item:hover,
+.event-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.activity-icon,
+.event-icon {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.dept-juvenil .activity-icon,
+.dept-juvenil .event-icon {
+    background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+}
+
+.dept-femenil .activity-icon,
+.dept-femenil .event-icon {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.dept-infantil .activity-icon,
+.dept-infantil .event-icon {
+    background: linear-gradient(135deg, #a8ff78 0%, #78ffd6 100%);
+}
+
+.activity-details h5,
+.event-details h5 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.activity-date,
+.activity-location,
+.event-datetime {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin: 5px 0;
+}
+
+/* Galería Expandible de Escuelas Sabáticas */
+.image-gallery {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    height: 300px;
+    margin: 20px 0;
+    gap: 10px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+@media (max-width: 1024px) {
+    .image-gallery {
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .image-gallery {
+        flex-direction: column;
+        height: auto;
+        gap: 8px;
+    }
+}
+
+.gallery-item {
+    flex: 1;
+    min-width: 60px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.5) 100%);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    flex: 2.5;
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3);
+}
+
+.gallery-item:hover::after {
+    background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+@media (max-width: 768px) {
+    .gallery-item {
+        height: 150px;
+        min-width: 100%;
+        flex: 1;
+    }
+
+    .gallery-item:hover {
+        flex: 1;
+        height: 200px;
+    }
+}
+
+/* ====================
+   Sección Eventos/Actividades
+   ==================== */
+.eventos {
+    position: relative;
+    background: none;
+    padding: 60px 5vw;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.linea-separacion {
+    width: 80%;
+    height: 3px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.linea-separacionFinal {
+    width: 80%;
+    height: 3px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.eventos-title {
+    margin-top: 20px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+/* Activity Cards */
+.activity-card {
+    transition: all 0.3s ease;
+    overflow: hidden;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+    height: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.2);
+}
+
+.img-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+    background: #222;
+}
+
+.activity-card .card-img-top {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.activity-card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+.img-placeholder {
+    height: 250px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 4rem;
+}
+
+.activity-card .card-body {
+    padding: 25px;
+    color: #fff;
+}
+
+.activity-card .card-title {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Grid de fotos */
+.parent {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-auto-rows: minmax(80px, auto);
+    gap: 12px;
+    margin: 30px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+@media (max-width: 1024px) {
+    .parent {
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: minmax(70px, auto);
+    }
+}
+
+@media (max-width: 768px) {
+    .parent {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: minmax(90px, auto);
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .parent {
+        grid-template-columns: 1fr;
+        grid-auto-rows: minmax(100px, auto);
+    }
+}
+
+.div1 {
+    grid-column: span 2;
+    grid-row: span 5;
+    grid-column-start: 2;
+    grid-row-start: 2;
+}
+
+.div2 {
+    grid-column: span 2;
+    grid-row: span 3;
+    grid-column-start: 4;
+    grid-row-start: 2;
+}
+
+.div3 {
+    grid-column: span 2;
+    grid-row: span 2;
+    grid-column-start: 4;
+    grid-row-start: 5;
+}
+
+.div4 {
+    grid-row: span 2;
+    grid-column-start: 6;
+    grid-row-start: 2;
+}
+
+.div5 {
+    grid-row: span 5;
+    grid-column-start: 6;
+    grid-row-start: 4;
+}
+
+.div6 {
+    grid-column: span 4;
+    grid-row: span 2;
+    grid-column-start: 2;
+    grid-row-start: 7;
+}
+
+.evento-foto {
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 3rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background-color: #333;
+}
+
+.evento-foto:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.3);
+}
+
+.evento-foto::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.evento-foto:hover::before {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 700px;
+    position: relative;
+    animation: slideDown 0.3s ease-out;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-content img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.modal-content h3 {
+    margin: 15px 0;
+    color: #fff;
+}
+
+.modal-content p {
+    margin-bottom: 25px;
+    color: #ccc;
+}
+
+.cerrar {
+    color: #fff;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10000;
+    transition: all 0.2s ease;
+}
+
+.cerrar:hover {
+    color: #f00;
+    transform: rotate(90deg);
+}
+
+.ver-album {
+    display: inline-block;
+    background-color: #1E4E59;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.ver-album:hover {
+    background-color: #163b44;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(30, 78, 89, 0.4);
+}
+
+/* ====================
+   Sección Únete
+   ==================== */
+.Unete {
+    position: relative;
+    background: none;
+    padding: 60px 5vw;
+    color: #fff;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.Unete-title {
+    margin-top: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.TextoUnt {
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    max-width: 900px;
+    margin: 0 auto 60px;
+    line-height: 1.7;
+    color: #e0e0e0;
+}
+
+/* Galería expandible */
+.image-gallery {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.gallery-item {
+    flex: 1;
+    min-width: 80px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    flex: 3;
+}
+
+.gallery-item:hover::after {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+    .image-gallery {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .gallery-item {
+        height: 150px;
+        min-width: 100%;
+    }
+
+    .gallery-item:hover {
+        flex: 1;
+        height: 250px;
+    }
+}

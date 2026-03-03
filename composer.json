@@ -1,0 +1,17 @@
+{
+    "name": "iglesia-de-dios/sistema",
+    "description": "Sistema de gestión de la Iglesia de Dios - El Salvador",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "": "vendor/"
+        }
+    },
+    "config": {
+        "vendor-dir": "vendor"
+    }
+}

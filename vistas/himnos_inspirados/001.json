@@ -1,0 +1,31 @@
+{
+    "id": 1,
+    "numero": 1,
+    "titulo": "Reunidos para darnos la paz",
+    "departamento": "juvenil",
+    "artista": null,
+    "letra": [
+        "1",
+        "Cuan hermoso es compartir,",
+        "momentos como el día de hoy,",
+        "Alegres entonando canciones,",
+        "que confiesan el nombre de Dios",
+        "//Reunidos en este lugar,",
+        "que es la Iglesia del Dios de Israel//",
+        "",
+        "CORO",
+        "Nuestro corazón,",
+        "está lleno de felicidad",
+        "//Porque en este lugar,",
+        "la presencia de Dios está//",
+        "",
+        "2",
+        "Mirar el rostro de cada uno,",
+        "de ustedes mis hermanos en Cristo Jesús",
+        "Es la dicha que hoy nos brinda el Señor,",
+        "de estrechar nuestras manos y brindarnos la paz,",
+        "//Esa paz que solo Dios nos da",
+        "y que el mundo no la puede entender//"
+    ],
+    "audio": "/iglesia/vistas/audio_himnos_inspirados/1.mp3"
+}

@@ -1,0 +1,32 @@
+{
+    "id": 2,
+    "numero": 2,
+    "titulo": "Canciones de amor",
+    "departamento": "juvenil",
+    "artista": null,
+    "letra": [
+        "1",
+        "Que triste es saber que el pasado no volverá,",
+        "Momentos tal vez que nos llenaron de felicidad.",
+        "Si estamos acá o estuvimos allá",
+        "si mañana talvez en otro lugar,",
+        "lo más importante, siempre será,",
+        "que busquemos a Dios",
+        "",
+        "CORO",
+        "Si mañana tal vez no me encuentran,",
+        "busquen en su corazón,",
+        "pues tal vez allí,",
+        "se encuentra un recuerdo de mi",
+        "Y si algún día estuvimos juntos",
+        "y la distancia nos separó,",
+        "nos sigue uniendo la fe",
+        "y un espíritu en Dios.",
+        "Yo siempre los llevo presente,",
+        "como olvidar la ocasión,",
+        "que en cierto lugar,",
+        "unidos cantamos a Dios",
+        "Canciones de amor."
+    ],
+    "audio": "/iglesia/vistas/audio_himnos_inspirados/02.mp3"
+}

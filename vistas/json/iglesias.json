@@ -1,0 +1,149 @@
+[
+    {
+        "id": 1,
+        "nombre": "Azacualpa",
+        "direccion": "Azacualpa",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.542332,
+        "lng": -89.180882,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 2,
+        "nombre": "Central",
+        "direccion": "A Un Costado Trasero De Gasolinera Puma Flor Blanca, colonia El Rosal",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.696078,
+        "lng": -89.216856,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 3,
+        "nombre": "El Progreso",
+        "direccion": "El Progreso",
+        "departamento": "La Libertad",
+        "distrito": "Distrito 1",
+        "lat": 13.726141,
+        "lng": -89.274722,
+        "ciudad": "La Libertad"
+    },
+    {
+        "id": 4,
+        "nombre": "Huizucar",
+        "direccion": "Calle Manuel Enrique Araujo, Huizucar",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.585571,
+        "lng": -89.231436,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 5,
+        "nombre": "Puerto de la Libertad",
+        "direccion": "Avenida Cocotero, Lotificación El morral, Puerto de la Libertad ",
+        "departamento": "La Libertad",
+        "distrito": "Distrito 1",
+        "lat": 13.488838,
+        "lng": -89.329419,
+        "ciudad": "La Libertad"
+    },
+    {
+        "id": 7,
+        "nombre": "Milingo",
+        "direccion": "Milingo",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.748823,
+        "lng": -89.169878,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 8,
+        "nombre": "Plan del Pino",
+        "direccion": "Calle principal y pasaje A #85, colonia Amiquino I, Plan del Pino",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.725008,
+        "lng": -89.152761,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 10,
+        "nombre": "San Isidro",
+        "direccion": "San Isidro",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.577734,
+        "lng": -89.173574,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 12,
+        "nombre": "Santiago Texacuangos",
+        "direccion": "",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 1",
+        "lat": 13.632611,
+        "lng": -89.120639,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 13,
+        "nombre": "Hacienda San Alfonso",
+        "direccion": "Caserio Hacienda San Alfonso",
+        "departamento": "La Libertad",
+        "distrito": "Distrito 1",
+        "lat": 13.512752,
+        "lng": -89.391843,
+        "ciudad": "La Libertad"
+    },
+    {
+        "id": 14,
+        "nombre": "Aguilares",
+        "direccion": "Colonia Los Mangos",
+        "departamento": "San Salvador",
+        "distrito": "Distrito 2",
+        "lat": 13.967842,
+        "lng": -89.173366,
+        "ciudad": "San Salvador"
+    },
+    {
+        "id": 15,
+        "nombre": "Santa Ana, Santa Ana",
+        "direccion": "Calle aldea San Antonio, entre final 29 y 31 calle poniente, contiguo a auto repuestos Chepito, barrio San Antonio, Santa Ana, Santa Ana.",
+        "departamento": "Santa Ana",
+        "distrito": "Distrito 7",
+        "lat": 13.983545,
+        "lng": -89.572024,
+        "ciudad": "Santa Ana"
+    },
+    {
+        "id": 16,
+        "nombre": "ilamatepec",
+        "direccion": "Lote número ocho, block M, lotificación Santa Teresa segunda etapa, cantón chupadero, Santa Ana.",
+        "departamento": "Santa Ana",
+        "distrito": "Distrito 7",
+        "lat": 13.958615,
+        "lng": -89.579914
+    },
+    {
+        "id": 17,
+        "nombre": "Las Pozas, Ahuachapán",
+        "direccion": "Las Pozas, Ahuachapán",
+        "departamento": "Ahuachapán",
+        "distrito": "Distrito 3",
+        "lat": 14.013409992092422,
+        "lng": -89.76213264471251
+    },
+    {
+        "id": 18,
+        "nombre": "Chalchuapa, Chalchuapa",
+        "direccion": "Colonia Tazumal n°1 poligono B, Lote 13, Chalchuapa",
+        "departamento": "Santa Ana",
+        "distrito": "Distrito 7",
+        "lat": 13.9788183,
+        "lng": -89.6726779
+    }
+]
